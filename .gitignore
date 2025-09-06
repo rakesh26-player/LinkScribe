@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+*.egg-info/
+.env
+venv/
+ENV/
+.venv/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# ngrok
+*.ngrok
+*.ngrok.log
+
+# Node/Frontend (if later you add npm)
+node_modules/
+dist/
+build/
